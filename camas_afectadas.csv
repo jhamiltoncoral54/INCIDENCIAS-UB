@@ -84,38 +84,7 @@ semana,anio,cultivo,blanco,bloque,nave,lado,cama,variedad,grado
 49,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 28,13,B,126,Danubio,1
 49,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 28,13,B,128,Besos,1
 49,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 28,13,B,130,Besos,1
-49,2026,Clavel,ACAROS,Bloque 5A,01,B,002,Trueno,1
-49,2026,Clavel,ACAROS,Bloque 5A,01,B,004,Trueno,1
-49,2026,Clavel,ACAROS,Bloque 5A,01,B,006,Trueno,1
-49,2026,Clavel,ACAROS,Bloque 5A,01,B,008,Corvette,1
-49,2026,Clavel,ACAROS,Bloque 5A,01,B,010,Virgilio,1
-49,2026,Clavel,ACAROS,Bloque 5B,02,B,014,Diamante,1
-49,2026,Clavel,ACAROS,Bloque 5B,02,B,018,Golem,1
-49,2026,Clavel,ACAROS,Bloque 5B,02,B,022,Golem,1
-49,2026,Clavel,ACAROS,Bloque 5B,02,B,024,Golem,1
-49,2026,Clavel,ACAROS,Bloque 08,09,A,099,Golem,2
-49,2026,Clavel,ACAROS,Bloque 08,09,A,101,Golem,2
-49,2026,Clavel,ACAROS,Bloque 08,10,A,111,Chopin,2
-49,2026,Clavel,ACAROS,Bloque 08,10,A,113,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,10,A,115,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,10,A,117,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,10,A,119,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,11,A,121,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,11,A,123,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,11,A,125,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,11,A,127,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,11,A,129,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,11,A,131,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,12,A,133,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,12,A,135,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,12,A,137,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,12,A,139,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,12,A,141,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,12,A,143,Daniko,2
-49,2026,Clavel,ACAROS,Bloque 08,08,B,096,Virgilio,2
-49,2026,Clavel,ACAROS,Bloque 08,12,B,144,Diamante,2
-49,2026,Clavel,ACAROS,Bloque 04,09,A,051,Virgilio,2
-49,2026,Clavel,HETEROSPORIUM,Bloque 5B,09,B,102,Daniko,1
+49,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 29,14,A,139,Besos,1
 49,2026,Limonium,MILDEO POLVOSO,Bloque 16,01,A,001,Supreme White,1
 49,2026,Limonium,MILDEO POLVOSO,Bloque 16,01,A,005,Supreme White,2
 49,2026,Limonium,MILDEO POLVOSO,Bloque 16,02,A,017,Tropink,1
@@ -261,3 +230,53 @@ semana,anio,cultivo,blanco,bloque,nave,lado,cama,variedad,grado
 49,2026,Limonium,MILDEO POLVOSO,Bloque 36,03,B,022,Supreme Blue,1
 49,2026,Limonium,MILDEO POLVOSO,Bloque 36,09,B,086,Misty Blue,1
 49,2026,Limonium,MILDEO POLVOSO,Bloque 37,01,A,001,Splendid Blue,1
+49,2026,Clavel,ACAROS,Bloque 5A,01,B,002,Trueno,1
+49,2026,Clavel,ACAROS,Bloque 5A,01,B,004,Trueno,1
+49,2026,Clavel,ACAROS,Bloque 5A,01,B,006,Trueno,1
+49,2026,Clavel,ACAROS,Bloque 5A,01,B,008,Corvette,1
+49,2026,Clavel,ACAROS,Bloque 5A,01,B,010,Virgilio,1
+49,2026,Clavel,ACAROS,Bloque 5B,02,B,014,Diamante,1
+49,2026,Clavel,ACAROS,Bloque 5B,02,B,018,Golem,1
+49,2026,Clavel,ACAROS,Bloque 5B,02,B,022,Golem,1
+49,2026,Clavel,ACAROS,Bloque 5B,02,B,024,Golem,1
+49,2026,Clavel,ACAROS,Bloque 7A,03,A,018,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,04,A,019,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,04,A,020,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,04,A,021,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,05,A,028,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,05,A,029,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,05,A,030,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,06,A,031,Verona,1
+49,2026,Clavel,ACAROS,Bloque 7A,09,A,049,Zeppelin,1
+49,2026,Clavel,ACAROS,Bloque 7B,05,A,030,Corvette,1
+49,2026,Clavel,ACAROS,Bloque 7B,09,A,051,Caramel,1
+49,2026,Clavel,ACAROS,Bloque 7B,09,A,052,Caramel,1
+49,2026,Clavel,ACAROS,Bloque 7B,09,A,053,Caramel,1
+49,2026,Clavel,ACAROS,Bloque 7B,09,A,054,Golem,1
+49,2026,Clavel,ACAROS,Bloque 7B,10,A,055,Golem,1
+49,2026,Clavel,ACAROS,Bloque 7B,10,A,056,Golem,2
+49,2026,Clavel,ACAROS,Bloque 7B,10,A,057,Golem,2
+49,2026,Clavel,ACAROS,Bloque 08,09,A,099,Golem,2
+49,2026,Clavel,ACAROS,Bloque 08,09,A,101,Golem,2
+49,2026,Clavel,ACAROS,Bloque 08,10,A,111,Chopin,2
+49,2026,Clavel,ACAROS,Bloque 08,10,A,113,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,10,A,115,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,10,A,117,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,10,A,119,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,11,A,121,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,11,A,123,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,11,A,125,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,11,A,127,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,11,A,129,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,11,A,131,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,12,A,133,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,12,A,135,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,12,A,137,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,12,A,139,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,12,A,141,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,12,A,143,Daniko,2
+49,2026,Clavel,ACAROS,Bloque 08,08,B,096,Virgilio,2
+49,2026,Clavel,ACAROS,Bloque 08,12,B,144,Diamante,2
+49,2026,Clavel,ACAROS,Bloque 04,09,A,051,Virgilio,2
+49,2026,Clavel,HETEROSPORIUM,Bloque 5B,09,B,102,Daniko,1
+49,2026,Clavel,HETEROSPORIUM,Bloque 06,06,B,064,Prinz,1
