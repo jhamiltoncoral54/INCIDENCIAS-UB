@@ -398,17 +398,18 @@ dash.draw('trc-charts', (el) => {
 });
 
 window.UB_HIST = ['hist-tit', 'tr-lead', 'tr-charts', 'histc-tit', 'trc-lead', 'trc-charts'];
-window.UB_redraw = () => ['histc-tit','trc-lead','trc-charts','hist-tit','sel-semana','sel-bloque','tit-bloque','lead','nota-metas','cards','hbar','tabla-bloque','tr-lead','tr-charts','gb-charts','matriz','sem-ult'].forEach((n) => dash.draw(n));
+window.UB_redraw = () => { if (document.querySelector('#cama-afectada') && !document.querySelector('#cama-afectada').hidden) window.UB_CA_redraw(); return ['histc-tit','trc-lead','trc-charts','hist-tit','sel-semana','sel-bloque','tit-bloque','lead','nota-metas','cards','hbar','tabla-bloque','tr-lead','tr-charts','gb-charts','matriz','sem-ult'].forEach((n) => dash.draw(n)); };
 window.UB_tab = (id) => {
   document.querySelectorAll('.ub .vista').forEach((v) => { v.hidden = v.id !== id; });
   document.querySelectorAll('.ub .tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
   if (id === 'historico') window.UB_HIST.forEach((n) => dash.draw(n));
   if (id === 'mortalidad') window.UB_MORT_redraw();
+  if (id === 'cama-afectada') window.UB_CA_redraw();
   dash.setLink(id);
 };
 document.querySelectorAll('.ub .tab').forEach((b) => b.addEventListener('click', () => window.UB_tab(b.dataset.tab)));
 if (location.hash === '#historico') window.UB_tab('historico');
-window.addEventListener('beforeprint', () => { document.querySelectorAll('.ub .vista').forEach((v) => { v.hidden = false; }); window.UB_HIST.forEach((n) => dash.draw(n)); window.UB_MORT_redraw(); });
+window.addEventListener('beforeprint', () => { document.querySelectorAll('.ub .vista').forEach((v) => { v.hidden = false; }); window.UB_HIST.forEach((n) => dash.draw(n)); window.UB_MORT_redraw(); window.UB_CA_redraw(); });
 window.addEventListener('afterprint', () => { const sel = document.querySelector('.ub .tab[aria-selected="true"]'); window.UB_tab(sel ? sel.dataset.tab : 'vista-semana'); });
 document.querySelectorAll('#ub-cult').forEach((sel) => {
   sel.value = window.UB.cultivo;
@@ -923,4 +924,141 @@ dash.draw('rango-sem', (el) => {
   if (!c || !c.semanas.length) { el.textContent = '—'; return; }
   const s = [...c.semanas].sort((a, b) => a - b);
   el.textContent = s[0] + ' a ' + s[s.length - 1];
+});
+
+/* ---------- Cama afectada ---------- */
+dash.calc('camas_af', {
+  title: 'Camas afectadas por blanco biológico',
+  inputs: ['camas_af_src'],
+  fn: (src) => src.map((r) => ({
+    semana: +r.semana, cultivo: r.cultivo, blanco: r.blanco, bloque: r.bloque,
+    nave: r.nave, lado: r.lado, cama: r.cama, variedad: r.variedad, grado: +r.grado
+  }))
+});
+
+window.UB_CA = () => {
+  const d = dash.data('camas_af');
+  if (d.status !== 'ok' || !d.data) return null;
+  const st = window.UB;
+  const semanas = [...new Set(d.data.map((r) => r.semana))].sort((a, b) => b - a);
+  const semana = semanas.includes(st.semana) ? st.semana : semanas[0];
+  const rows = d.data.filter((r) => r.cultivo === st.cultivo && r.semana === semana);
+  const blancos = [...new Set(rows.map((r) => r.blanco))].sort();
+  const porBloque = d3.rollups(rows, (v) => v.length, (r) => r.bloque)
+    .map(([k, camas]) => ({ k, camas })).sort((a, b) => b.camas - a.camas);
+  const porVariedad = d3.rollups(rows, (v) => ({ camas: v.length, bloques: new Set(v.map((r) => r.bloque)).size }), (r) => r.variedad)
+    .map(([k, o]) => ({ k, ...o })).sort((a, b) => b.camas - a.camas);
+  const nombres = [...new Set(porBloque.map((b) => b.k))].sort(window.UB_CMP_BLOQUE);
+  if (!st.caBloque || !nombres.includes(st.caBloque)) st.caBloque = porBloque[0] ? porBloque[0].k : null;
+  return { semana, semanas, rows, blancos, porBloque, porVariedad, bloque: st.caBloque, cubre: semanas.includes(st.semana) };
+};
+
+window.UB_CA_redraw = () => ['ca-fuente', 'ca-tit', 'ca-lead', 'ca-cards', 'ca-hbar', 'ca-det-tit', 'ca-camas', 'ca-variedad'].forEach((n) => dash.draw(n));
+
+window.UB_CA_BARRAS = (el, items, etiqueta, alTocar) => {
+  el.replaceChildren();
+  if (!items.length) { el.textContent = 'Sin camas afectadas en esta semana.'; return; }
+  const W = Math.max(280, el.clientWidth), rowH = 26;
+  const svg = d3.select(el).append('svg').attr('width', '100%')
+    .attr('viewBox', `0 0 ${W} ${items.length * rowH + 30}`).attr('role', 'img').attr('aria-label', etiqueta);
+  const tmp = svg.append('g'); let ml = 0;
+  items.forEach((r) => { ml = Math.max(ml, tmp.append('text').text(r.etq).node().getComputedTextLength()); });
+  tmp.remove(); ml += 12;
+  const x = d3.scaleLinear().domain([0, Math.max(1, d3.max(items, (r) => r.camas))]).nice().range([ml, W - 70]);
+  const h = items.length * rowH;
+  svg.append('g').selectAll('line').data(x.ticks(5)).join('line')
+    .attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 0).attr('y2', h).style('stroke', 'var(--cds-chart-grid)');
+  const ax = svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${h + 4})`)
+    .call(d3.axisBottom(x).ticks(5).tickSize(0));
+  ax.select('.domain').remove();
+  const g = svg.append('g').selectAll('g').data(items).join('g').attr('transform', (r, i) => `translate(0,${i * rowH})`);
+  g.append('text').attr('x', ml - 8).attr('y', rowH / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((r) => r.etq);
+  g.append('rect').attr('x', x(0)).attr('y', 5).attr('height', rowH - 10).attr('rx', 3)
+    .attr('width', (r) => Math.max(0, x(r.camas) - x(0))).style('fill', 'var(--cds-chart-categorical-1)');
+  g.append('text').attr('x', (r) => x(r.camas) + 6).attr('y', rowH / 2).attr('dy', '0.35em')
+    .style('fill', 'var(--color-fg-muted)').text((r) => r.camas + (r.camas === 1 ? ' cama' : ' camas'));
+  if (alTocar) {
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH)
+      .style('fill', 'transparent').style('cursor', 'pointer').on('click', (ev, r) => alTocar(r));
+  }
+};
+
+dash.draw('ca-fuente', (el) => {
+  el.textContent = 'WiPest · Informe Cama DIPE · camas con presencia del blanco biológico · finca UB';
+});
+
+dash.draw('ca-tit', (el) => {
+  const c = window.UB_CA();
+  el.textContent = c ? 'Camas afectadas · ' + window.UB.cultivo + ' · semana ' + c.semana : 'Camas afectadas';
+});
+
+dash.draw('ca-lead', (el) => {
+  const c = window.UB_CA();
+  if (!c) { el.textContent = dash.data('camas_af').status === 'error' ? 'No se pudo cargar' : '—'; return; }
+  if (!c.rows.length) {
+    el.textContent = 'No hay lectura de cama afectada para ' + window.UB.cultivo + ' en la semana ' + c.semana + '.';
+    return;
+  }
+  const b = c.porBloque[0];
+  const v = c.porVariedad[0];
+  let t = c.rows.length + (c.rows.length === 1 ? ' cama afectada' : ' camas afectadas') +
+    ' en ' + c.porBloque.length + (c.porBloque.length === 1 ? ' bloque' : ' bloques') +
+    '. Blanco: ' + c.blancos.join(' y ') + '. El bloque ' + b.k.replace('Bloque ', '') + ' concentra ' + b.camas +
+    ', y la variedad más afectada es ' + v.k + ' con ' + v.camas + '.';
+  if (!c.cubre) t += ' La semana ' + window.UB.semana + ' no tiene lectura de cama; se muestra la ' + c.semana + '.';
+  el.textContent = t;
+});
+
+dash.draw('ca-cards', (el) => {
+  const c = window.UB_CA();
+  el.replaceChildren();
+  if (!c || !c.rows.length) { el.textContent = '—'; return; }
+  const g2 = c.rows.filter((r) => r.grado >= 2).length;
+  const datos = [
+    ['Camas afectadas', String(c.rows.length), 'semana ' + c.semana],
+    ['Bloques con presencia', String(c.porBloque.length), 'el mayor: ' + c.porBloque[0].k.replace('Bloque ', '')],
+    ['Variedades afectadas', String(c.porVariedad.length), 'la mayor: ' + c.porVariedad[0].k],
+    ['Camas en grado 2 o más', String(g2), 'de ' + c.rows.length + ' afectadas']
+  ];
+  for (const [lbl, big, det] of datos) {
+    const d = document.createElement('div'); d.className = 'card';
+    const l = document.createElement('div'); l.className = 'lbl'; l.textContent = lbl;
+    const b = document.createElement('div'); b.className = 'big'; b.textContent = big;
+    const s = document.createElement('div'); s.className = 'det'; s.textContent = det;
+    d.append(l, b, s); el.append(d);
+  }
+});
+
+dash.draw('ca-hbar', (el) => {
+  const c = window.UB_CA();
+  if (!c) { el.textContent = dash.data('camas_af').status === 'error' ? 'No se pudo cargar' : '—'; return; }
+  window.UB_CA_BARRAS(el, c.porBloque.map((b) => ({ ...b, etq: b.k.replace('Bloque ', 'Bl ') })),
+    'Camas afectadas por bloque', (r) => { window.UB.caBloque = r.k; window.UB_CA_redraw(); });
+});
+
+dash.draw('ca-det-tit', (el) => {
+  const c = window.UB_CA();
+  el.textContent = c && c.bloque ? 'Camas afectadas del ' + c.bloque : 'Camas afectadas del bloque';
+});
+
+dash.draw('ca-camas', (tbl) => {
+  const c = window.UB_CA();
+  tbl.replaceChildren();
+  if (!c) { tbl.createTBody().insertRow().insertCell().textContent = 'Cargando…'; return; }
+  const rows = c.rows.filter((r) => r.bloque === c.bloque)
+    .sort((a, b) => b.grado - a.grado || a.nave.localeCompare(b.nave) || a.cama.localeCompare(b.cama));
+  if (!rows.length) { tbl.createTBody().insertRow().insertCell().textContent = 'Sin camas afectadas en este bloque.'; return; }
+  UB_tabla(tbl, ['Bloque', 'Nave', 'Lado', 'Cama', 'Variedad', 'Blanco', 'Grado'],
+    rows.map((r) => ({ grado: r.grado, celdas: [r.bloque.replace('Bloque ', ''), r.nave, r.lado, r.cama, r.variedad, r.blanco, String(r.grado)] })),
+    (td, f, i) => { if (i === 6 && f.grado >= 2) td.className = 'over'; });
+});
+
+dash.draw('ca-variedad', (tbl) => {
+  const c = window.UB_CA();
+  tbl.replaceChildren();
+  if (!c) { tbl.createTBody().insertRow().insertCell().textContent = 'Cargando…'; return; }
+  if (!c.porVariedad.length) { tbl.createTBody().insertRow().insertCell().textContent = 'Sin camas afectadas en esta semana.'; return; }
+  const filas = c.porVariedad.map((v) => ({ celdas: [v.k, String(v.camas), String(v.bloques)] }));
+  filas.push({ clase: 'total', celdas: ['TOTAL', String(c.rows.length), String(c.porBloque.length)] });
+  UB_tabla(tbl, ['Variedad', 'Camas afectadas', 'Bloques'], filas);
 });

@@ -95,6 +95,7 @@
     <button type="button" class="tab" role="tab" data-tab="vista-semana" aria-selected="true">Semana</button>
     <button type="button" class="tab" role="tab" data-tab="historico" aria-selected="false">Histórico</button>
     <button type="button" class="tab" role="tab" data-tab="mortalidad" aria-selected="false">Mortalidad</button>
+    <button type="button" class="tab" role="tab" data-tab="cama-afectada" aria-selected="false">Cama afectada</button>
   </nav>
 
   <div id="vista-semana" class="vista">
@@ -272,12 +273,44 @@
     </div>
   </section>
   </div>
+
+  <div id="cama-afectada" class="vista" hidden>
+    <p class="sub" data-draw="ca-fuente">—</p>
+    <h2 data-draw="ca-tit">—</h2>
+    <p class="lead" data-draw="ca-lead">—</p>
+
+    <section id="ca-resumen">
+      <div class="cards" data-draw="ca-cards" data-source="camas_af"></div>
+    </section>
+
+    <section id="ca-bloques">
+      <h2>Camas afectadas por bloque</h2>
+      <p class="sub">Número de camas con presencia del blanco en la semana elegida. Toca un bloque para ver sus camas abajo.</p>
+      <div class="hbar" data-draw="ca-hbar" data-source="camas_af"></div>
+    </section>
+
+    <section id="ca-detalle">
+      <h2 data-draw="ca-det-tit">—</h2>
+      <p class="sub">Cada cama afectada con su nave, lado, variedad y grado de afectación.</p>
+      <div class="wrap">
+        <table class="t-left" data-draw="ca-camas" data-source="camas_af" aria-label="Camas afectadas del bloque"></table>
+      </div>
+    </section>
+
+    <section id="ca-variedades">
+      <h2>Variedades con más camas afectadas</h2>
+      <div class="wrap">
+        <table class="t-left" data-draw="ca-variedad" data-source="camas_af" aria-label="Camas afectadas por variedad"></table>
+      </div>
+    </section>
+  </div>
+
 </div>
 </div>
 
 <script src="d3.min.js"></script>
 <script src="dash.js"></script>
 <script src="ub.js"></script>
-<script>window.UB_cargar({ incidencia: 'datos.csv', mortalidad_src: 'mortalidad.csv', camas_src: 'camas.csv', edad_src: 'edad.csv', camas_oct_src: 'camas_oct.csv' });</script>
+<script>window.UB_cargar({ incidencia: 'datos.csv', mortalidad_src: 'mortalidad.csv', camas_src: 'camas.csv', edad_src: 'edad.csv', camas_oct_src: 'camas_oct.csv', camas_af_src: 'camas_afectadas.csv' });</script>
 </body>
 </html>
