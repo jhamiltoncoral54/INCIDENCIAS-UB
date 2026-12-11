@@ -9,7 +9,7 @@
    Y para Informe Cama DIPE:
      CA_INIT(semana)           finca, anio, semana y todos los bloques
      CA_CORRER(fam, prod, bl)  familia, producto, variedades y blanco
-     CA_LEER()                 camas con valor > 0
+     CA_LEER()                 camas con valor > 0\n     CA_MULTI(fam,prod,[blancos])  varios blancos en una sola consulta\n     CA_LEER_MULTI()           una linea por cama y blanco con valor > 0\n     CA_LISTO_MULTI(blanco)    true cuando la consulta multiple ya cargo
 */
 (() => {
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -123,4 +123,34 @@ window.CA_LEER = () => {
   }
   return { blanco, n: con.length, txt: con.join('\n') };
 };
+
+window.CA_MULTI = async (familia, producto, blancos) => {
+  await elegir(1, [familia]); await esperar(3000);
+  await elegir(2, [producto]); await esperar(3000);
+  await elegir(3, null); await esperar(2500);
+  await elegir(4, blancos); await esperar(1500);
+  await graficar(0);
+  return 'lanzado';
+};
+
+window.CA_LEER_MULTI = () => {
+  const ts = [...document.querySelectorAll('table')];
+  const blancos = celdas(ts[2].querySelector('tr'));
+  const izq = [...ts[1].querySelectorAll('tr')].map(celdas);
+  const der = [...ts[3].querySelectorAll('tr')].map(celdas);
+  const out = [];
+  for (let i = 0; i < izq.length; i++) {
+    const a = izq[i], b = der[i] || [];
+    if (a.length < 6) continue;
+    if (!/^[0-9A-Z]+$/.test(a[2]) || a[2] === 'TOTAL') continue;
+    blancos.forEach((bl, j) => {
+      const v = parseFloat(b[j]);
+      if (v > 0) out.push([bl, a[2], a[4], a[3], a[5], a[1], b[j]].join('|'));
+    });
+  }
+  return { blancos, n: out.length, txt: out.join('\n') };
+};
+
+window.CA_LISTO_MULTI = (ultimoBlanco) =>
+  !/Cargando/.test(document.body.innerText) && CA_LEER_MULTI().blancos.includes(ultimoBlanco);
 })();
