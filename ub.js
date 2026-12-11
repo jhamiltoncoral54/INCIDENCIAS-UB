@@ -942,18 +942,23 @@ window.UB_CA = () => {
   const st = window.UB;
   const semanas = [...new Set(d.data.map((r) => r.semana))].sort((a, b) => b - a);
   const semana = semanas.includes(st.semana) ? st.semana : semanas[0];
-  const rows = d.data.filter((r) => r.cultivo === st.cultivo && r.semana === semana);
-  const blancos = [...new Set(rows.map((r) => r.blanco))].sort();
+  const todas = d.data.filter((r) => r.cultivo === st.cultivo && r.semana === semana);
+  const blancos = [...new Set(todas.map((r) => r.blanco))].sort();
+  const porBlanco = d3.rollups(todas, (v) => v.length, (r) => r.blanco)
+    .map(([k, camas]) => ({ k, camas })).sort((a, b) => b.camas - a.camas || a.k.localeCompare(b.k));
+  if (st.caBlanco !== 'TODOS' && !blancos.includes(st.caBlanco)) st.caBlanco = 'TODOS';
+  const blanco = st.caBlanco || 'TODOS';
+  const rows = blanco === 'TODOS' ? todas : todas.filter((r) => r.blanco === blanco);
   const porBloque = d3.rollups(rows, (v) => v.length, (r) => r.bloque)
     .map(([k, camas]) => ({ k, camas })).sort((a, b) => b.camas - a.camas);
   const porVariedad = d3.rollups(rows, (v) => ({ camas: v.length, bloques: new Set(v.map((r) => r.bloque)).size }), (r) => r.variedad)
     .map(([k, o]) => ({ k, ...o })).sort((a, b) => b.camas - a.camas);
   const nombres = [...new Set(porBloque.map((b) => b.k))].sort(window.UB_CMP_BLOQUE);
   if (!st.caBloque || !nombres.includes(st.caBloque)) st.caBloque = porBloque[0] ? porBloque[0].k : null;
-  return { semana, semanas, rows, blancos, porBloque, porVariedad, bloque: st.caBloque, cubre: semanas.includes(st.semana) };
+  return { semana, semanas, todas, rows, blancos, blanco, porBlanco, porBloque, porVariedad, bloque: st.caBloque, cubre: semanas.includes(st.semana) };
 };
 
-window.UB_CA_redraw = () => ['ca-fuente', 'ca-tit', 'ca-lead', 'ca-cards', 'ca-hbar', 'ca-det-tit', 'ca-camas', 'ca-variedad'].forEach((n) => dash.draw(n));
+window.UB_CA_redraw = () => ['ca-fuente', 'ca-tit', 'ca-lead', 'ca-sel-blanco', 'ca-cards', 'ca-blancos', 'ca-hbar', 'ca-det-tit', 'ca-camas', 'ca-variedad'].forEach((n) => dash.draw(n));
 
 window.UB_CA_BARRAS = (el, items, etiqueta, alTocar) => {
   el.replaceChildren();
@@ -989,21 +994,29 @@ dash.draw('ca-fuente', (el) => {
 
 dash.draw('ca-tit', (el) => {
   const c = window.UB_CA();
-  el.textContent = c ? 'Camas afectadas · ' + window.UB.cultivo + ' · semana ' + c.semana : 'Camas afectadas';
+  el.textContent = c ? 'Camas afectadas · ' + window.UB.cultivo + ' · semana ' + c.semana +
+    (c.blanco === 'TODOS' ? '' : ' · ' + c.blanco) : 'Camas afectadas';
 });
 
 dash.draw('ca-lead', (el) => {
   const c = window.UB_CA();
   if (!c) { el.textContent = dash.data('camas_af').status === 'error' ? 'No se pudo cargar' : '—'; return; }
   if (!c.rows.length) {
-    el.textContent = 'No hay lectura de cama afectada para ' + window.UB.cultivo + ' en la semana ' + c.semana + '.';
+    el.textContent = c.blanco === 'TODOS'
+      ? 'No hay lectura de cama afectada para ' + window.UB.cultivo + ' en la semana ' + c.semana + '.'
+      : 'Sin camas con ' + c.blanco + ' en ' + window.UB.cultivo + ' en la semana ' + c.semana + '.';
     return;
   }
   const b = c.porBloque[0];
   const v = c.porVariedad[0];
   let t = c.rows.length + (c.rows.length === 1 ? ' cama afectada' : ' camas afectadas') +
-    ' en ' + c.porBloque.length + (c.porBloque.length === 1 ? ' bloque' : ' bloques') +
-    '. Blanco: ' + c.blancos.join(' y ') + '. El bloque ' + b.k.replace('Bloque ', '') + ' concentra ' + b.camas +
+    ' en ' + c.porBloque.length + (c.porBloque.length === 1 ? ' bloque' : ' bloques') + '. ';
+  t += c.blanco === 'TODOS'
+    ? (c.blancos.length === 1 ? 'Un solo blanco con lectura: ' + c.blancos[0] + '. '
+      : c.blancos.length + ' blancos con lectura, y el que más se extiende es ' + c.porBlanco[0].k +
+        ' con ' + c.porBlanco[0].camas + (c.porBlanco[0].camas === 1 ? ' cama. ' : ' camas. '))
+    : 'Blanco: ' + c.blanco + '. ';
+  t += 'El bloque ' + b.k.replace('Bloque ', '') + ' concentra ' + b.camas +
     ', y la variedad más afectada es ' + v.k + ' con ' + v.camas + '.';
   if (!c.cubre) t += ' La semana ' + window.UB.semana + ' no tiene lectura de cama; se muestra la ' + c.semana + '.';
   el.textContent = t;
@@ -1015,9 +1028,11 @@ dash.draw('ca-cards', (el) => {
   if (!c || !c.rows.length) { el.textContent = '—'; return; }
   const g2 = c.rows.filter((r) => r.grado >= 2).length;
   const datos = [
-    ['Camas afectadas', String(c.rows.length), 'semana ' + c.semana],
+    ['Camas afectadas', String(c.rows.length), c.blanco === 'TODOS' ? 'semana ' + c.semana + ' · todos los blancos' : 'semana ' + c.semana + ' · ' + c.blanco],
     ['Bloques con presencia', String(c.porBloque.length), 'el mayor: ' + c.porBloque[0].k.replace('Bloque ', '')],
-    ['Variedades afectadas', String(c.porVariedad.length), 'la mayor: ' + c.porVariedad[0].k],
+    c.blanco === 'TODOS'
+      ? ['Blancos con lectura', String(c.blancos.length), 'el mayor: ' + c.porBlanco[0].k]
+      : ['Variedades afectadas', String(c.porVariedad.length), 'la mayor: ' + c.porVariedad[0].k],
     ['Camas en grado 2 o más', String(g2), 'de ' + c.rows.length + ' afectadas']
   ];
   for (const [lbl, big, det] of datos) {
@@ -1027,6 +1042,23 @@ dash.draw('ca-cards', (el) => {
     const s = document.createElement('div'); s.className = 'det'; s.textContent = det;
     d.append(l, b, s); el.append(d);
   }
+});
+
+dash.draw('ca-sel-blanco', (sel) => {
+  const c = window.UB_CA();
+  const op = [new Option('Todos los blancos', 'TODOS')];
+  if (c) c.porBlanco.forEach((b) => op.push(new Option(b.k + ' (' + b.camas + ')', b.k)));
+  sel.replaceChildren(...op);
+  sel.value = c ? c.blanco : 'TODOS';
+  sel.onchange = () => { window.UB.caBlanco = sel.value; window.UB.caBloque = null; window.UB_CA_redraw(); };
+});
+
+dash.draw('ca-blancos', (el) => {
+  const c = window.UB_CA();
+  if (!c) { el.textContent = dash.data('camas_af').status === 'error' ? 'No se pudo cargar' : '—'; return; }
+  window.UB_CA_BARRAS(el, c.porBlanco.map((b) => ({ ...b, etq: b.k })),
+    'Camas afectadas por blanco biológico',
+    (r) => { window.UB.caBlanco = r.k; window.UB.caBloque = null; window.UB_CA_redraw(); });
 });
 
 dash.draw('ca-hbar', (el) => {

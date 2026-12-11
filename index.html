@@ -279,8 +279,19 @@
     <h2 data-draw="ca-tit">—</h2>
     <p class="lead" data-draw="ca-lead">—</p>
 
+    <div class="bar" id="ca-filtro">
+      <span><label for="ub-ca-blanco">Blanco biológico</label>
+        <select id="ub-ca-blanco" class="dash-select" data-draw="ca-sel-blanco" aria-label="Blanco biológico"></select></span>
+    </div>
+
     <section id="ca-resumen">
       <div class="cards" data-draw="ca-cards" data-source="camas_af"></div>
+    </section>
+
+    <section id="ca-por-blanco">
+      <h2>Camas afectadas por blanco biológico</h2>
+      <p class="sub">Todos los blancos con meta del cultivo en la semana elegida. Toca un blanco para filtrar el resto de la pestaña.</p>
+      <div class="hbar" data-draw="ca-blancos" data-source="camas_af"></div>
     </section>
 
     <section id="ca-bloques">
