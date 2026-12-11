@@ -267,8 +267,300 @@ semana,anio,cultivo,blanco,bloque,nave,lado,cama,variedad,grado
 49,2026,Clavel,ACAROS,Bloque 04,09,A,051,Virgilio,2
 49,2026,Clavel,HETEROSPORIUM,Bloque 5B,09,B,102,Daniko,1
 49,2026,Clavel,HETEROSPORIUM,Bloque 06,06,B,064,Prinz,1
+50,2026,Clavel,ACAROS,Bloque 06,01,A,007,Doncel,1
+50,2026,Clavel,TRIPS FLOR,Bloque 06,05,A,059,Caronte,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,07,A,077,Selva,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,A,093,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,A,095,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,10,A,113,Gioele,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,10,A,115,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,10,A,117,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,10,A,119,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,11,A,127,Zeppelin,1
+50,2026,Clavel,TRIPS FLOR,Bloque 06,04,B,044,Zafiro,1
+50,2026,Clavel,HETEROSPORIUM,Bloque 06,06,B,062,Prinz,1
+50,2026,Clavel,HETEROSPORIUM,Bloque 06,06,B,064,Prinz,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,B,086,Chopin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,B,088,Chopin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,B,090,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,B,092,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,B,094,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,08,B,096,Miranda,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,09,B,102,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,09,B,104,Golem,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,10,B,120,Chopin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 06,14,B,164,Verona,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7A,02,A,011,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,03,A,018,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,04,A,023,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,05,A,027,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,05,A,028,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,05,A,029,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,05,A,030,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,06,A,031,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,06,A,035,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7A,06,A,031,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7A,06,A,032,Verona,1
+50,2026,Clavel,ACAROS,Bloque 7A,06,A,036,Zeppelin,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7A,13,A,073,Virgilio,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7A,13,A,074,Virgilio,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7A,15,A,086,Daniko,1
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 7A,15,A,087,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7A,17,A,099,Daniko,1
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 7A,21,A,123,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7A,22,A,130,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,01,A,001,Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,01,A,002,Trueno,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,01,A,005,Trueno,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,01,A,006,Trueno,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,03,A,014,Virgilio,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,04,A,019,Zafiro,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,04,A,020,Zafiro,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,04,A,023,Zafiro,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,04,A,024,Zafiro,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,08,A,043,Chopin,1
+50,2026,Clavel,ACAROS,Bloque 7B,09,A,050,Caramel,1
+50,2026,Clavel,ACAROS,Bloque 7B,09,A,051,Caramel,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,09,A,051,Caramel,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,09,A,052,Caramel,1
+50,2026,Clavel,ACAROS,Bloque 7B,09,A,054,Golem,1
+50,2026,Clavel,ACAROS,Bloque 7B,10,A,055,Golem,1
+50,2026,Clavel,ACAROS,Bloque 7B,10,A,056,Golem,1
+50,2026,Clavel,ACAROS,Bloque 7B,10,A,057,Golem,1
+50,2026,Clavel,ACAROS,Bloque 7B,10,A,058,Golem,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,10,A,057,Golem,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,10,A,058,Golem,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,12,A,071,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,13,A,075,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,13,A,076,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,13,A,078,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,13,A,078,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,18,A,106,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,19,A,111,Caronte,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,19,A,113,Caronte,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,19,A,114,Caronte,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,20,A,115,Caronte,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,20,A,116,Caronte,1
+50,2026,Clavel,TRIPS BROTE,Bloque 7B,21,A,122,Brut,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,22,A,131,Prinz,1
+50,2026,Clavel,TRIPS FLOR,Bloque 7B,23,A,134,Prinz,1
+50,2026,Clavel,TRIPS FLOR,Bloque 08,02,A,017,Daniko,1
+50,2026,Clavel,ACAROS,Bloque 08,09,A,103,Caramel,2
+50,2026,Clavel,TRIPS FLOR,Bloque 08,09,A,105,Nobbio Violet,1
+50,2026,Clavel,ACAROS,Bloque 08,10,A,113,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,10,A,115,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,10,A,117,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,10,A,119,Daniko,2
+50,2026,Clavel,HETEROSPORIUM,Bloque 08,10,A,117,Daniko,1
+50,2026,Clavel,ACAROS,Bloque 08,11,A,121,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,11,A,123,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,11,A,125,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,11,A,127,Daniko,2
+50,2026,Clavel,HETEROSPORIUM,Bloque 08,11,A,123,Daniko,1
+50,2026,Clavel,HETEROSPORIUM,Bloque 08,11,A,127,Daniko,1
+50,2026,Clavel,ACAROS,Bloque 08,11,A,129,Daniko,3
+50,2026,Clavel,ACAROS,Bloque 08,11,A,131,Daniko,3
+50,2026,Clavel,ACAROS,Bloque 08,12,A,133,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,12,A,135,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,12,A,141,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 08,12,A,143,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 08,01,B,006,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,05,B,054,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,05,B,056,Caronte,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,05,B,058,Caronte,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,05,B,060,Caronte,1
+50,2026,Clavel,HETEROSPORIUM,Bloque 08,06,B,062,Prinz,2
+50,2026,Clavel,ACAROS,Bloque 08,08,B,096,Virgilio,2
+50,2026,Clavel,ACAROS,Bloque 08,09,B,098,Trueno,2
+50,2026,Clavel,TRIPS BROTE,Bloque 08,09,B,098,Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,09,B,100,Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,12,B,134,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,12,B,136,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,12,B,138,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 08,12,B,140,Diamante,1
+50,2026,Clavel,ACAROS,Bloque 08,12,B,142,Diamante,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,A,001,Daniko-Trueno-Trueno-Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,A,009,Daniko-Trueno-Trueno-Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,A,011,Daniko-Trueno-Trueno-Trueno,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,A,001,Daniko-Trueno-Trueno-Trueno,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,A,009,Daniko-Trueno-Trueno-Trueno,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,A,011,Daniko-Trueno-Trueno-Trueno,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,A,003,Daniko-Trueno-Trueno,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,A,005,Daniko-Trueno-Trueno,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,02,A,013,Daniko-Trueno-Trueno,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,A,017,Daniko-Trueno-Trueno-Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,A,019,Daniko-Trueno-Trueno-Trueno,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,02,A,017,Daniko-Trueno-Trueno-Trueno,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,02,A,019,Daniko-Trueno-Trueno-Trueno,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,05,A,057,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,05,A,059,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,06,A,065,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,06,A,067,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,06,A,069,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,06,A,071,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,12,A,133,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,12,A,135,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,12,A,141,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,12,A,143,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,B,006,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,B,008,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,B,010,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,01,B,012,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,B,006,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,B,008,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,B,010,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,01,B,012,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,B,014,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,B,016,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,B,018,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,B,020,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,B,022,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,02,B,024,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,02,B,016,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,02,B,018,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,02,B,022,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,03,B,026,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,03,B,030,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,03,B,032,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,03,B,034,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,03,B,036,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,03,B,028,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,03,B,030,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,03,B,034,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,04,B,040,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,04,B,044,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,04,B,048,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 10,04,B,042,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 10,05,B,050,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 10,05,B,054,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 10,05,B,056,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,05,B,054,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,05,B,056,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,05,B,056,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,06,B,062,Daniko,2
+50,2026,Clavel,TRIPS FLOR,Bloque 10,06,B,072,Daniko,2
+50,2026,Clavel,ACAROS,Bloque 10,06,B,070,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,07,B,074,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,07,B,076,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,07,B,078,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,07,B,080,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,07,B,078,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,08,B,090,Daniko,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,08,B,092,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,08,B,090,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,09,B,098,Daniko,1
+50,2026,Clavel,TRIPS FLOR,Bloque 10,09,B,098,Daniko,2
+50,2026,Clavel,TRIPS BROTE,Bloque 10,09,B,100,Miranda,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,12,B,138,Miranda,1
+50,2026,Clavel,TRIPS BROTE,Bloque 10,12,B,140,Miranda,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,02,A,021,Nobbio Burgundy,1
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,A,025,Nobbio Burgundy,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,A,027,Nobbio Burgundy,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,A,029,Doncel,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,A,031,Corvette,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,04,A,045,Zeppelin,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,04,A,047,Nobbio Cherry,2
+50,2026,Clavel,TRIPS BROTE,Bloque 19,06,A,065,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,06,A,067,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,06,A,069,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,06,A,071,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,07,A,073,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,07,A,075,Nobbio Violet,1
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,B,030,Chopin,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,B,032,Chopin,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,B,034,Chopin,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,03,B,036,Diamante,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,04,B,040,Diamante,2
+50,2026,Clavel,BABOSA DAÑO Y/O PRESENCIA,Bloque 19,05,B,050,Diamante,2
+50,2026,Clavel,TRIPS BROTE,Bloque 19,05,B,054,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,05,B,056,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,07,B,078,Gioele,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,07,B,080,Gioele,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,07,B,082,Cheerio,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,07,B,084,Metalica,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,08,B,086,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,08,B,088,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,08,B,090,Verona,1
+50,2026,Clavel,TRIPS BROTE,Bloque 19,08,B,092,Verona,1
+50,2026,Clavel,TRIPS FLOR,Bloque 04,01,A,001,Trueno,2
+50,2026,Clavel,TRIPS FLOR,Bloque 04,01,A,003,Trueno,2
+50,2026,Clavel,TRIPS BROTE,Bloque 04,01,A,004,Trueno,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,02,A,007,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,02,A,009,Diamante,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,02,A,010,Diamante,1
+50,2026,Clavel,TRIPS FLOR,Bloque 04,02,A,009,Diamante,2
+50,2026,Clavel,TRIPS FLOR,Bloque 04,02,A,012,Novia,2
+50,2026,Clavel,TRIPS BROTE,Bloque 04,03,A,017,Moon Light,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,03,A,018,Moon Light,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,05,A,027,Zeppelin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,05,A,028,Zeppelin,1
+50,2026,Clavel,TRIPS FLOR,Bloque 04,05,A,027,Zeppelin,2
+50,2026,Clavel,TRIPS FLOR,Bloque 04,05,A,030,Nobbio Violet,2
+50,2026,Clavel,TRIPS BROTE,Bloque 04,06,A,031,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,06,A,032,Nobbio Violet,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,06,A,033,Chopin,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,06,A,034,Chopin,1
+50,2026,Clavel,ACAROS,Bloque 04,09,A,049,Virgilio,2
+50,2026,Clavel,ACAROS,Bloque 04,09,A,050,Virgilio,2
+50,2026,Clavel,ACAROS,Bloque 04,09,A,051,Virgilio,2
+50,2026,Clavel,ACAROS,Bloque 04,09,A,052,Corvette,2
+50,2026,Clavel,TRIPS FLOR,Bloque 04,09,A,054,Corvette,2
+50,2026,Clavel,TRIPS BROTE,Bloque 04,10,A,055,Corvette,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,10,A,056,Corvette,1
+50,2026,Clavel,TRIPS FLOR,Bloque 04,10,A,055,Corvette,2
+50,2026,Clavel,TRIPS BROTE,Bloque 04,13,A,075,Nobbio Cherry,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,13,A,076,Nobbio Cherry,1
+50,2026,Clavel,TRIPS BROTE,Bloque 04,14,A,079,Doncel,1
+50,2026,Clavel,ACAROS,Bloque 04,14,A,084,Prinz,2
+50,2026,Clavel,TRIPS BROTE,Bloque 04,14,A,084,Prinz,1
+50,2026,Clavel,TRIPS FLOR,Bloque 04,14,A,084,Prinz,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,01,A,001,Besos,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 25,02,A,013,Besos,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,02,A,017,Besos,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,02,A,019,Besos,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,03,A,025,Besos,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,03,A,027,Besos,2
+50,2026,Statice,AFIDOS,Bloque 25,03,A,029,Besos,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,04,A,033,Besos,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,04,A,035,Danubio,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,05,A,041,Danubio,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,05,A,043,Danubio,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,05,A,045,Danubio,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,06,A,053,Pippa Wings,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,06,A,055,Pippa Wings,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,07,A,065,Pippa Wings,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,07,A,067,Pippa Wings,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 25,07,A,069,Pippa Wings,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,09,A,085,Navy,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,09,A,087,Navy,2
+50,2026,Statice,AFIDOS,Bloque 25,09,A,089,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,09,A,089,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,10,A,091,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,10,A,093,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,10,A,095,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,10,A,097,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,10,A,099,Navy,1
+50,2026,Statice,AFIDOS,Bloque 25,11,A,105,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,11,A,109,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,12,A,111,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,12,A,113,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,12,A,115,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,01,B,002,Besos,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,01,B,004,Besos,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,02,B,018,Besos,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,02,B,020,Besos,2
+50,2026,Statice,AFIDOS,Bloque 25,04,B,032,Besos,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,07,B,068,Pippa Wings,2
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,09,B,086,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,09,B,088,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,09,B,090,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,10,B,092,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,11,B,106,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,11,B,108,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,12,B,114,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 25,12,B,116,Navy,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 27,04,A,032,Besos,1
+50,2026,Statice,BABOSA DAÑO Y/O PRESENCIA,Bloque 27,09,A,080,Besos,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 27,07,B,057,Besos,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 27,07,B,059,Besos,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 27,07,B,061,Besos,1
@@ -281,82 +573,173 @@ semana,anio,cultivo,blanco,bloque,nave,lado,cama,variedad,grado
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 28,13,B,126,Danubio,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 28,13,B,128,Besos,1
 50,2026,Statice,BOTRYTIS BASAL (CORONA),Bloque 28,13,B,130,Besos,1
-50,2026,Clavel,ACAROS,Bloque 06,01,A,007,Doncel,1
-50,2026,Clavel,ACAROS,Bloque 7A,03,A,018,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,04,A,023,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,05,A,027,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,05,A,028,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,05,A,029,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,05,A,030,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,06,A,031,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,06,A,035,Verona,1
-50,2026,Clavel,ACAROS,Bloque 7A,06,A,036,Zeppelin,1
-50,2026,Clavel,ACAROS,Bloque 7B,09,A,050,Caramel,1
-50,2026,Clavel,ACAROS,Bloque 7B,09,A,051,Caramel,1
-50,2026,Clavel,ACAROS,Bloque 7B,09,A,054,Golem,1
-50,2026,Clavel,ACAROS,Bloque 7B,10,A,055,Golem,1
-50,2026,Clavel,ACAROS,Bloque 7B,10,A,056,Golem,1
-50,2026,Clavel,ACAROS,Bloque 7B,10,A,057,Golem,1
-50,2026,Clavel,ACAROS,Bloque 7B,10,A,058,Golem,1
-50,2026,Clavel,ACAROS,Bloque 08,09,A,103,Caramel,2
-50,2026,Clavel,ACAROS,Bloque 08,10,A,113,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,10,A,115,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,10,A,117,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,10,A,119,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,11,A,121,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,11,A,123,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,11,A,125,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,11,A,127,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,11,A,129,Daniko,3
-50,2026,Clavel,ACAROS,Bloque 08,11,A,131,Daniko,3
-50,2026,Clavel,ACAROS,Bloque 08,12,A,133,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,12,A,135,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,12,A,141,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,12,A,143,Daniko,2
-50,2026,Clavel,ACAROS,Bloque 08,08,B,096,Virgilio,2
-50,2026,Clavel,ACAROS,Bloque 08,09,B,098,Trueno,2
-50,2026,Clavel,ACAROS,Bloque 08,12,B,142,Diamante,2
-50,2026,Clavel,ACAROS,Bloque 04,09,A,049,Virgilio,2
-50,2026,Clavel,ACAROS,Bloque 04,09,A,050,Virgilio,2
-50,2026,Clavel,ACAROS,Bloque 04,09,A,051,Virgilio,2
-50,2026,Clavel,ACAROS,Bloque 04,09,A,052,Corvette,2
-50,2026,Clavel,ACAROS,Bloque 04,14,A,084,Prinz,2
-50,2026,Clavel,HETEROSPORIUM,Bloque 06,06,B,062,Prinz,1
-50,2026,Clavel,HETEROSPORIUM,Bloque 06,06,B,064,Prinz,1
-50,2026,Clavel,HETEROSPORIUM,Bloque 08,10,A,117,Daniko,1
-50,2026,Clavel,HETEROSPORIUM,Bloque 08,11,A,123,Daniko,1
-50,2026,Clavel,HETEROSPORIUM,Bloque 08,11,A,127,Daniko,1
-50,2026,Clavel,HETEROSPORIUM,Bloque 08,06,B,062,Prinz,2
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 18,01,A,001,Supreme White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 18,01,A,003,Supreme White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 18,01,A,005,Supreme White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 18,01,A,007,Supreme White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,A,053,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,A,055,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,A,057,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,A,059,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,A,053,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,A,055,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,A,057,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,06,A,057,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,06,A,059,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,A,061,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,A,063,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,A,065,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,A,067,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,A,069,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,07,A,061,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,07,A,063,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,07,A,065,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,07,A,069,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,07,A,065,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,07,A,067,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,07,A,069,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,A,071,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,A,073,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,A,077,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,A,079,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,A,071,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,A,073,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,A,075,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,A,077,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,A,079,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,08,A,075,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,08,A,079,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,A,081,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,A,083,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,A,085,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,A,087,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,A,089,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,09,A,085,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,A,091,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,A,093,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,A,095,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,10,A,093,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,10,A,095,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,10,A,093,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,A,097,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,A,099,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,11,A,105,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,11,A,107,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,11,A,109,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,A,111,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,12,A,111,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,12,A,113,Splendid Blue,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,12,A,115,Splendid Blue,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,12,A,117,Splendid Blue,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,12,A,119,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,A,113,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,A,115,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,A,117,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,A,119,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,A,113,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,A,115,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,A,119,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,A,121,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,A,123,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,A,125,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,A,127,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,A,129,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,13,A,121,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,13,A,123,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,13,A,125,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,13,A,127,Splendid Blue,1
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,13,A,129,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,A,131,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,A,133,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,A,135,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,A,137,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,A,139,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,14,A,133,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,14,A,135,Splendid Blue,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,14,A,135,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,03,B,030,Supreme White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,B,052,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,B,058,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,B,060,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,B,052,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,B,054,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,B,056,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,B,058,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,06,B,060,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,06,B,054,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,B,062,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,B,064,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,B,066,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,B,068,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,07,B,070,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,07,B,062,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,07,B,068,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,07,B,066,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,07,B,068,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,07,B,070,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,B,072,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,B,074,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,B,076,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,B,078,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,08,B,080,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,B,072,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,B,074,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,B,076,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,B,078,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,08,B,080,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,08,B,072,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,08,B,078,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,B,082,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,B,084,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,B,086,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,B,088,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,09,B,090,Misty White,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,09,B,082,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,09,B,086,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,09,B,088,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,B,092,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,B,094,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,B,096,Misty White,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,10,B,094,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,B,098,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,10,B,100,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,11,B,102,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,11,B,104,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,11,B,110,Misty White,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,B,112,Misty White,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,B,114,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,B,116,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,B,118,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,12,B,120,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,B,114,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,12,B,116,Splendid Blue,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,12,B,116,Splendid Blue,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,13,B,122,Splendid Blue,2
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 18,13,B,124,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,B,122,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,B,124,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,B,126,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,B,128,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,13,B,130,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,13,B,122,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,13,B,124,Splendid Blue,2
+50,2026,Limonium,TRIPS ADULTO,Bloque 18,13,B,124,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,B,132,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,B,134,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,B,136,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,B,138,Splendid Blue,2
 50,2026,Limonium,MILDEO POLVOSO,Bloque 18,14,B,140,Splendid Blue,2
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,14,B,134,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,14,B,136,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,14,B,138,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 18,14,B,140,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,01,A,001,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,01,A,003,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,01,A,005,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,01,A,007,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,01,A,005,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,01,A,009,Misty Blue,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,01,A,005,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,02,A,011,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,02,A,017,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,02,A,019,Misty Blue,1
@@ -367,9 +750,66 @@ semana,anio,cultivo,blanco,bloque,nave,lado,cama,variedad,grado
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,03,A,029,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,04,A,031,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,04,A,033,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,04,A,031,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,04,A,037,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,04,A,039,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,05,A,049,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,A,051,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,A,053,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,A,055,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,A,057,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,A,059,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,06,A,053,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,A,061,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,A,063,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,A,065,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,A,067,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,A,069,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,07,A,061,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,07,A,063,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,07,A,069,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,08,A,071,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,08,A,077,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,A,071,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,A,073,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,A,075,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,A,079,Misty White,1
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 34,09,A,089,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,09,A,089,Misty White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,01,B,002,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,01,B,004,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,01,B,010,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 34,02,B,012,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,02,B,012,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,03,B,022,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,03,B,024,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,03,B,026,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,03,B,028,Misty Blue,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,05,B,046,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,B,054,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,B,056,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,B,058,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,06,B,060,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,06,B,058,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,B,062,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,07,B,064,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,07,B,062,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,07,B,070,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,B,076,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,B,078,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 34,08,B,080,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,08,B,076,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,08,B,078,Misty White,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 34,08,B,080,Misty White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 34,09,B,082,Misty White,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,01,A,001,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,01,A,005,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,02,A,017,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,03,A,029,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,09,A,087,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,01,B,002,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,03,B,024,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 35,04,B,034,Splendid Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,A,001,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,A,003,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,A,005,Supreme White,1
@@ -380,16 +820,62 @@ semana,anio,cultivo,blanco,bloque,nave,lado,cama,variedad,grado
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,A,015,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,A,017,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,A,019,Supreme White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,02,A,015,Supreme White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,02,A,017,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,03,A,021,Supreme Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,03,A,023,Supreme Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,03,A,029,Supreme Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,04,A,037,Supreme Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,06,A,053,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,06,A,059,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,08,A,075,Misty Blue,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,09,A,081,Misty Blue,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,09,A,089,Misty Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,B,002,Splendid Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,B,004,Splendid Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,B,006,Splendid Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,B,008,Splendid Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,01,B,010,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,01,B,002,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,01,B,006,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,01,B,008,Splendid Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,01,B,010,Splendid Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,B,012,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,B,014,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,B,016,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,B,018,Supreme White,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,02,B,020,Supreme White,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,03,B,022,Supreme Blue,1
 50,2026,Limonium,MILDEO POLVOSO,Bloque 36,03,B,028,Supreme Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,03,B,030,Supreme Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,04,B,032,Supreme Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,04,B,036,Supreme Blue,1
+50,2026,Limonium,TRIPS ADULTO,Bloque 36,04,B,038,Supreme Blue,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,05,B,044,Misty Blue,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,05,B,050,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,05,B,046,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,07,B,070,Misty Blue,1
+50,2026,Limonium,BOTRYTIS BASAL (CORONA),Bloque 36,08,B,080,Misty Blue,1
+50,2026,Limonium,MILDEO VELLOSO,Bloque 36,09,B,088,Misty Blue,1
+50,2026,Limonium,BABOSA DAÑO Y/O PRESENCIA,Bloque 36,09,B,090,Misty Blue,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 02,03,A,027,Ever Snow,1
+50,2026,Sinensis,TRIPS LARVA,Bloque 02,03,A,029,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 02,06,A,061,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,13,A,153,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,13,A,155,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,14,A,157,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,14,A,159,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,14,A,161,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 02,01,B,002,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 02,01,B,004,Ever Snow,1
+50,2026,Sinensis,BABOSA DAÑO Y/O PRESENCIA,Bloque 02,05,B,054,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 02,13,B,148,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,13,B,150,Ever Snow,1
+50,2026,Sinensis,BOTRYTIS FLOR,Bloque 02,14,B,162,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 24,05,A,055,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 24,01,B,010,Ever Snow,1
+50,2026,Sinensis,TRIPS LARVA,Bloque 24,06,B,072,Ever Snow,1
+50,2026,Sinensis,BABOSA DAÑO Y/O PRESENCIA,Bloque 31,01,A,011,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 31,02,B,022,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 31,03,B,026,Ever Snow,1
+50,2026,Sinensis,TRIPS ADULTO,Bloque 31,03,B,028,Ever Snow,1
